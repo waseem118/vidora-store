@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المنتجات | Vidora Store</title>
+  <meta name="description" content="تصفحي منتجات Vidora Store حسب القسم مع فلترة وبحث فوري وترتيب أنيق." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.png" alt="شعار Vidora Store" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-en">Vidora Store</span>
+          <span class="brand-ar">ڤـيـدورا سـتـور</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html" class="active">المنتجات</a>
+        <a href="wishlist.html">المفضلة</a>
+        <a href="cart.html">السلة <span id="cartCount" class="badge-count">0</span></a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="return-policy.html">سياسة الاستبدال والاسترجاع</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع الليلي">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero soft-hero">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-badge">منتجاتنا</span>
+          <h1>اكتشفي جميع المنتجات</h1>
+          <p>فلترة، بحث فوري، وترتيب مريح داخل واجهة عربية راقية وسهلة الاستخدام.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div class="filters-box reveal">
+          <div class="filter-group">
+            <label for="searchInput">بحث</label>
+            <input type="text" id="searchInput" placeholder="ابحثي عن منتج..." />
+          </div>
+
+          <div class="filter-group">
+            <label for="categoryFilter">القسم</label>
+            <select id="categoryFilter">
+              <option value="الكل">الكل</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="sortFilter">الترتيب</label>
+            <select id="sortFilter">
+              <option value="default">افتراضي</option>
+              <option value="name-asc">الاسم: أ إلى ي</option>
+              <option value="price-asc">السعر: الأقل أولًا</option>
+              <option value="price-desc">السعر: الأعلى أولًا</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="productsGrid" class="products-grid"></div>
+        <div id="emptyProducts" class="empty-state hidden">
+          <h3>لا توجد منتجات مطابقة</h3>
+          <p>جربي تغيير البحث أو الفلترة لعرض منتجات أخرى.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Vidora Store — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/products.js"></script>
+</body>
+</html>

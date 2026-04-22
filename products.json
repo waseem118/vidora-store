@@ -1,0 +1,333 @@
+[
+    {
+      "id": 1,
+      "name": "سيريوم مافالا دبل لاش  مقوي للرموش والحواجب 10ml",
+      "slug": "silk-hair-serum",
+      "price": 8500,
+      "currency": "ر.ي",
+      "description": "سيروم فاخر يمنح الشعر نعومة ولمعانًا ويساعد على تقليل الهيشان والتقصف مع استخدام يومي خفيف يناسب أغلب أنواع الشعر.",
+      "images": [
+        "assets/images/41.png"
+      ],
+      "availability": "متوفر",
+      "featured": true,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Beauty",
+      "tags": ["شعر", "سيروم", "نعومة", "لمعان"]
+    },
+    {
+      "id": 2,
+      "name": "سيروم مضيء بفيتامين من ايكوالبيري",
+      "slug": "velvet-sunscreen",
+      "price": 12000,
+      "currency": "ر.ي",
+      "description": "سيروم مضيء بفيتامين من ايكوالبيري | نياسيناميد 4% + سيروم لتفتيح الوجه مع حمض الهيالورونيك وفيتامين E | البقع الداكنة، عناية غير متساوية | العناية بالبشرة الكورية، 1.01 اونصة سائلة",
+      "images": [
+        "assets/images/42.png",
+        "assets/images/43.png"
+      ],
+      "availability": "متوفر",
+      "featured": true,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Skin",
+      "tags": ["بشرة", "حماية", "واقي شمس"]
+    },
+    {
+      "id": 3,
+      "name": "كريم فيت لإزالة الشعر للبشرة الحساسة.",
+      "slug": "luxury-matte-lipstick",
+      "category": "المكياج",
+      "price": 5000,
+      "currency": "ر.ي",
+      "description": "",
+      "images": [
+        "assets/images/44.png"
+      
+      ],
+      "availability": "متوفر",
+      "featured": true,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Makeup",
+      "tags": ["روج", "مكياج", "شفاه"]
+    },
+    {
+      "id": 4,
+      "name": " شامبو زيت الزيتون من توب برفكت 500ml",
+      "slug": "professional-hair-straightener",
+      "category": "العناية بالشعر",
+      "price": 1800,
+      "currency": "ر.ي",
+      "description": "",
+      "images": [
+        "assets/images/30.png"
+      ],
+      "availability": "متوفر",
+      "featured": true,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Tools",
+      "tags": ["مملس", "شعر", "تصفيف"]
+    },
+    {
+      "id": 5,
+      "name": "مجموعة فرش مكياج أنيقة",
+      "slug": "elegant-brush-set",
+      "category": "العناية بالشعر",
+      "price": 15000,
+      "currency": "ر.ي",
+      "description": "مجموعة فرش متنوعة بلمسة راقية لتطبيق المكياج اليومي والاحترافي، مع تصميم مريح وشعيرات ناعمة.",
+      "images": [
+        "assets/images/28.png"
+      ],
+      "availability": "متوفر",
+      "featured": false,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Makeup",
+      "tags": ["فرش", "مكياج", "أدوات"]
+    },
+    {
+      "id": 6,
+      "name": "عطر لمسة أنوثة",
+      "slug": "feminine-touch-perfume",
+      "category": "العناية بالشعر",
+      "price": 18000,
+      "currency": "ر.ي",
+      "description": "عطر أنثوي راقٍ بنفحات ناعمة ولمسة فاخرة تناسب الاستخدام اليومي والمناسبات الخاصة.",
+      "images": [
+        "assets/images/29.png"
+      ],
+      "availability": "متوفر",
+      "featured": false,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Fragrance",
+      "tags": ["عطر", "أنوثة", "فاخر"]
+    },
+    {
+      "id": 7,
+      "name": "استشارة عناية بالبشرة",
+      "slug": "skin-care-consultation",
+      "category": "العناية بالشعر",
+      "price": 10000,
+      "currency": "ر.ي",
+      "description": "استشارة مخصصة لمساعدتك على اختيار روتين مناسب للعناية بالبشرة حسب طبيعة البشرة والاحتياج اليومي.",
+      "images": [
+        "assets/images/31.png"
+      ],
+      "availability": "متوفر",
+      "featured": true,
+      "wishlist": false,
+      "consultationType": "استشارة فردية",
+      "brand": "Vidora Care",
+      "tags": ["استشارة", "بشرة", "روتين"]
+    },
+    {
+      "id": 8,
+      "name": "إكسسوار شعر أنيق",
+      "slug": "elegant-hair-accessory",
+      "category": "العناية بالشعر",
+      "price": 3500,
+      "currency": "ر.ي",
+      "description": "إكسسوار شعر أنيق يكمل الإطلالة اليومية والمناسبات بلمسة ناعمة وجذابة.",
+      "images": [
+        "assets/images/32.png"
+      ],
+      "availability": "متوفر",
+      "featured": false,
+      "wishlist": false,
+      "consultationType": "",
+      "brand": "Vidora Style",
+      "tags": ["إكسسوار", "شعر", "أناقة"]
+    },
+    {
+        "id": 9,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "وسيم",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/41.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 10,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "وسيم",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/33.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 11,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "وسيم",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/34.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 12,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/35.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 13,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/36.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 14,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/37.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 15,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/38.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 16,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/39.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 17,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "العناية بالشعر",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/40.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 18,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "وسيم",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/45.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      },
+      {
+        "id": 19,
+        "name": " waseem ",
+        "slug": "وسيم",
+        "category": "وسيم",
+        "price": 10000000,
+        "currency": "ر.ي",
+        "description": "ڤـيـدورا سـتـور لجميع مستحضرات وادوات التجميل ",
+        "images": [
+          "assets/images/46.png"
+        
+        ],
+        "availability": "متوفر",
+        "featured": true,
+        "wishlist": false,
+        "tags": ["استشارة", "بشرة", "روتين"]
+      }
+  ]

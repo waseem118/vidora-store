@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السلة | Vidora Store</title>
+  <meta name="description" content="سلة Vidora Store مع تعديل الكميات وإرسال الطلب مباشرة إلى واتساب." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="cart">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.png" alt="شعار Vidora Store" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-en">Vidora Store</span>
+          <span class="brand-ar">ڤـيـدورا سـتـور</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="wishlist.html">المفضلة</a>
+        <a href="cart.html" class="active">السلة <span id="cartCount" class="badge-count">0</span></a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="return-policy.html">سياسة الاستبدال والاسترجاع</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع الليلي">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero soft-hero">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-badge">سلة التسوق</span>
+          <h1>راجعي طلبك قبل التحويل إلى واتساب</h1>
+          <p>يمكنك تعديل الكمية أو حذف أي منتج ثم إتمام الطلب عبر واتساب.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container cart-layout">
+        <div class="cart-list-wrapper">
+          <div id="cartItems"></div>
+          <div id="emptyCart" class="empty-state hidden">
+            <h3>السلة فارغة</h3>
+            <p>لم تقومي بإضافة أي منتج بعد.</p>
+            <a href="products.html" class="btn btn-primary">الذهاب إلى المنتجات</a>
+          </div>
+        </div>
+
+        <aside class="cart-summary">
+          <div class="summary-card">
+            <h3>ملخص الطلب</h3>
+            <div class="summary-row">
+              <span>عدد المنتجات</span>
+              <strong id="summaryItems">0</strong>
+            </div>
+            <div class="summary-row total">
+              <span>الإجمالي</span>
+              <strong id="summaryTotal">0 ر.ي</strong>
+            </div>
+          </div>
+
+          <form id="checkoutForm" class="checkout-form">
+            <h3>بيانات العميل</h3>
+
+            <div class="input-group">
+              <label for="customerName">الاسم الكامل</label>
+              <input type="text" id="customerName" required />
+            </div>
+
+            <div class="input-group">
+              <label for="customerPhone">رقم الهاتف</label>
+              <input type="tel" id="customerPhone" required />
+            </div>
+
+            <div class="input-group">
+              <label for="customerCity">المدينة</label>
+              <input type="text" id="customerCity" required />
+            </div>
+
+            <div class="input-group">
+              <label for="customerAddress">العنوان</label>
+              <textarea id="customerAddress" rows="3" required></textarea>
+            </div>
+
+            <div class="input-group">
+              <label for="customerNotes">ملاحظات</label>
+              <textarea id="customerNotes" rows="3" placeholder="أي ملاحظات إضافية للطلب"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">إتمام الطلب عبر واتساب</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Vidora Store — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cart.js"></script>
+</body>
+</html>

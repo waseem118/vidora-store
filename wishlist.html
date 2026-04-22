@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المفضلة | Vidora Store</title>
+  <meta name="description" content="قائمة المفضلة الخاصة بك داخل Vidora Store محفوظة محليًا." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body data-page="wishlist">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.png" alt="شعار Vidora Store" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-en">Vidora Store</span>
+          <span class="brand-ar">ڤـيـدورا سـتـور</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a href="products.html">المنتجات</a>
+        <a href="wishlist.html" class="active">المفضلة</a>
+        <a href="cart.html">السلة <span id="cartCount" class="badge-count">0</span></a>
+        <a href="contact.html">تواصل معنا</a>
+        <a href="return-policy.html">سياسة الاستبدال والاسترجاع</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع الليلي">☾</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-hero soft-hero">
+      <div class="container">
+        <div class="section-heading center">
+          <span class="section-badge">المفضلة</span>
+          <h1>منتجاتك المفضلة</h1>
+          <p>احفظي المنتجات التي تعجبك وعودي إليها بسهولة في أي وقت.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container">
+        <div id="wishlistGrid" class="products-grid"></div>
+        <div id="emptyWishlist" class="empty-state hidden">
+          <h3>المفضلة فارغة</h3>
+          <p>لم تقومي بإضافة أي منتج إلى المفضلة بعد.</p>
+          <a href="products.html" class="btn btn-primary">تصفّح المنتجات</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Vidora Store — جميع الحقوق محفوظة</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/wishlist.js"></script>
+</body>
+</html>
